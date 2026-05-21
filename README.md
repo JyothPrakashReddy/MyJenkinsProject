@@ -1,0 +1,2 @@
+# MyJenkinsProject
+Branching Strategy (GitFlow)
